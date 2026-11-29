@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# ESP-IDF build outputs / generated config
+passport/build/
+passport/sdkconfig
+passport/sdkconfig.old
+passport/managed_components/
+
+# local credentials (never commit)
+passport/main/secrets.h
+
+# logs / temporary files
+*.log
+*.tmp
+/tmp/
