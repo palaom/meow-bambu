@@ -1,3 +1,5 @@
+> 语言：[中文](README.md) · [English](README.en.md)
+
 # 喵喵拓竹伴侣 · MeowBambu
 
 一个运行在 **FoloToy AI Passport（ESP32-C3 / 8MB Flash / 240×320 竖屏 / 三键）** 上的拓竹打印机云端只读看板。
